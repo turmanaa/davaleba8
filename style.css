@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  height: 100vh;
+}
+
+.conteiner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 435px;
+  height: 795px;
+  margin-left: 345px;
+  margin-top: 145px;
+  gap: 20px;
+}
+
+.header {
+  display: flex;
+  align-self: flex-start;
+  gap: 18px;
+  align-items: center;
+}
+
+.p_1 {
+  display: flex;
+  align-self: flex-start;
+  font-size: 15px;
+  color: #949494;
+}
+
+.register {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 17px;
+}
+
+input {
+  padding: 20px;
+  width: 434px;
+  height: 60px;
+  opacity: 0.5;
+}
+
+label {
+  font-size: 20px;
+  opacity: 0.8;
+}
+
+.red_0 {
+  color: red;
+}
+
+button {
+  border: none;
+  width: 433px;
+  height: 69px;
+  border-radius: 8px;
+}
+.buttons {
+  display: flex;
+  flex-direction: column;
+  margin-top: 40px;
+  gap: 33px;
+}
+.btn {
+  background-color: #4443ff;
+  color: #ffff;
+  font-size: 15px;
+}
+
+.btn_2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  font-size: 15px;
+  color: #4443ff;
+  gap: 24px;
+  border: 1px solid #949494;
+}
+
+a {
+  color: #4443ff;
+  text-decoration: none;
+}
+
+.last_text {
+  font-size: 15px;
+  color: #949494;
+}
